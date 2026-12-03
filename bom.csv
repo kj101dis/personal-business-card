@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Index,LCSC#,MPN,Package,RoHS,MOQ,Multiple
+Battery base Gold -40℃~+85℃ CR2032 SMD Blade Type Power Connector Assemblies,Part,5,0.24,1.20,https://www.lcsc.com/product-detail/C22363833.html,Lian Xin Technology,Grant,,1,C22363833,CR2032-BS-6,SMD,yes,5,5
+Tactile Switch SPST 160gf 1.5mm 5.1mm x 5.1mm Surface Mount,Part,20,0.0198,0.40,https://www.lcsc.com/product-detail/C318884.html,XKB Connection,Grant,,2,C318884,TS-1187A-B-A-B,"SMD-4P,5.1x5.1mm",yes,20,20
+10uF ±10% 25V Ceramic Capacitor X5R 0805,Part,20,0.0305,0.61,https://www.lcsc.com/product-detail/C15850.html,Samsung Electro-Mechanics,Grant,,3,C15850,CL21A106KAYNNNE,0805,yes,20,20
+100nF ±10% 50V Ceramic Capacitor X7R 0805,Part,20,0.0139,0.28,https://www.lcsc.com/product-detail/C49678.html,YAGEO,Grant,,4,C49678,CC0805KRX7R9BB104,0805,yes,20,20
+33Ω ±1% 125mW 0805 Thick Film Resistor,Part,100,0.0056,0.56,https://www.lcsc.com/product-detail/C17634.html,UNI-ROYAL,Grant,,5,C17634,0805W8F330JT5E,0805,yes,100,100
+White LED Indication - Discrete 2.6V~3.2V 0805,Part,50,0.0143,0.72,https://www.lcsc.com/product-detail/C34499.html,Hubei KENTO Elec,Grant,,6,C34499,KT-0805W,0805,yes,50,50
+"53Kbit/s ISO 15693,NFC I2C SO-8 RFID, RF Access, Monitoring ICs RoHS",Part,5,0.9253,4.63,https://www.lcsc.com/product-detail/C3304276.html,ST,Grant,,7,C3304276,ST25DV04KC-IE6S3,SO-8,yes,1,1
+AVR 8 Bit 20MHz SOIC-8 Microcontrollers RoHS,Part,5,1.6408,8.20,https://www.lcsc.com/product-detail/C616056.html,MICROCHIP,Grant,,8,C616056,ATTINY402-SSNR,SOIC-8,yes,1,1
+pcb,PCB,1,4.00,4.00,https://jlcpcb.com,jlcpcb,Grant,,,,,,,,
+Total,,,,20.60,,,,,,,,,,,
