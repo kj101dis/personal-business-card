@@ -23,7 +23,7 @@ I wanted to learn real hardware design: drawing a schematic, laying out a PCB in
 | 6 | White LED | C34499 | KT-0805W | 0805 | 50 | 0.0143 | 0.72 | [LCSC](https://www.lcsc.com/product-detail/C34499.html) |
 | 7 | NFC tag IC (ISO 15693) | C3304276 | ST25DV04KC-IE6S3 | SO-8 | 5 | 0.9253 | 4.63 | [LCSC](https://www.lcsc.com/product-detail/C3304276.html) |
 | 8 | ATtiny402 microcontroller | C616056 | ATTINY402-SSNR | SOIC-8 | 5 | 1.6408 | 8.20 | [LCSC](https://www.lcsc.com/product-detail/C616056.html) |
-| 9 | PCB (white mask, ENIG, 1.6 mm) | — | — | — | 1 order | 21.00 | 21.00 | [JLCPCB](https://jlcpcb.com) |
-| | **Total** | | | | | | **$37.60** | |
+| 9 | PCB | — | — | — | 1 order | 7.5 | 7.5 | [JLCPCB](https://jlcpcb.com) |
+| | **Total** | | | | | | **$24.10** | |
 
 Per card: 1 battery holder, 1 switch, 1 × 10 µF, 1 × 100 nF, 3 × 33 Ω, 6 LEDs, 1 ST25DV, 1 ATtiny402. Bought quantities are set by LCSC minimum orders. The CR2032 cell itself isn't included.
