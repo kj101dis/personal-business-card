@@ -6,7 +6,7 @@ A credit card sized business card that is also a working circuit board. Tap it w
 
 <img width="775" height="424" alt="Screenshot 2026-12-07 9 29 06 PM" src="https://github.com/user-attachments/assets/b9d3d863-3fe7-4d4c-97e5-a2985a272501" />
 
-
+  
 ## Why I made it
 
 I wanted to learn real hardware design: drawing a schematic, laying out a PCB in KiCad, designing an NFC antenna and programming a microcontroller. I also wanted something useful at the end. A business card that lights up and opens my website when you tap it is a lot more memorable to use at hackathons and events than a paper one.
