@@ -4,9 +4,11 @@
 
 A credit card sized business card that is also a working circuit board. Tap it with a phone and NFC opens my website, or scan the QR code on the back. Press the button and six white LEDs play a light show, run by an ATtiny402 microcontroller on a CR2032 coin cell. The board is white with gold (ENIG) artwork, and the NFC antenna is a gold coil traced into the copper. It was designed in KiCad, and every part comes from LCSC.
 
-<img width="775" height="424" alt="Screenshot 2026-12-07 9 29 06 PM" src="https://github.com/user-attachments/assets/b9d3d863-3fe7-4d4c-97e5-a2985a272501" />
+<img src="images/pcb-render.png" />
 
-  <img width="667" height="436" alt="image" src="https://github.com/user-attachments/assets/8d795df6-beb0-49f5-bbc1-94ed310325f2" />
+<img src="images/pcb-layout.png" />
+
+<img src="images/schematic.png" />
 
 ## Why I made it
 
